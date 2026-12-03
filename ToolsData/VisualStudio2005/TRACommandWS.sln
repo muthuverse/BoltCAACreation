@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TRACommandFW", "TRACommandFW.vcproj", "{AE58AADE-6DB8-44DE-9B5E-AA6B67EC9182}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TRABatchMod.m", "TRACommandFW\TRABatchMod.m.vcproj", "{0E4E0F10-1F4F-4C4F-8CF3-67565D123BC8}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TRAClassMod.m", "TRACommandFW\TRAClassMod.m.vcproj", "{B0B2C956-F053-4798-8ABD-9A512C90019B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TRACommandMod.m", "TRACommandFW\TRACommandMod.m.vcproj", "{58C8A10A-0999-438A-AC9E-5F141D0F5C85}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE58AADE-6DB8-44DE-9B5E-AA6B67EC9182}.Debug|Win32.ActiveCfg = Debug|Win32
+		{AE58AADE-6DB8-44DE-9B5E-AA6B67EC9182}.Release|Win32.ActiveCfg = Release|Win32
+		{0E4E0F10-1F4F-4C4F-8CF3-67565D123BC8}.Debug|Win32.ActiveCfg = Debug|Win32
+		{0E4E0F10-1F4F-4C4F-8CF3-67565D123BC8}.Release|Win32.ActiveCfg = Release|Win32
+		{B0B2C956-F053-4798-8ABD-9A512C90019B}.Debug|Win32.ActiveCfg = Debug|Win32
+		{B0B2C956-F053-4798-8ABD-9A512C90019B}.Release|Win32.ActiveCfg = Release|Win32
+		{58C8A10A-0999-438A-AC9E-5F141D0F5C85}.Debug|Win32.ActiveCfg = Debug|Win32
+		{58C8A10A-0999-438A-AC9E-5F141D0F5C85}.Release|Win32.ActiveCfg = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

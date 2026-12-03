@@ -1,0 +1,31 @@
+// DO NOT EDIT :: THE CAA2 WIZARD WILL REPLACE ALL THE CODE HERE
+CATDlgDialog TRACreateLineDialog
+{
+  STYLE = CATDlgWndBtnOKCancel|CATDlgGridLayout;
+}
+
+CATDlgLabel point1
+{
+  FATHER = TRACreateLineDialog;
+  GRID = { 0, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgSelectorList SelectorList002
+{
+  FATHER = TRACreateLineDialog;
+  GRID = { 0, 1, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgLabel point2
+{
+  FATHER = TRACreateLineDialog;
+  GRID = { 1, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgSelectorList SelectorList004
+{
+  FATHER = TRACreateLineDialog;
+  GRID = { 1, 1, 1, 1, CATGRID_4SIDES };
+}
+
+// END WIZARD REPLACEMENT ZONE

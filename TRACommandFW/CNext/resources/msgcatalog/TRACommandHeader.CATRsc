@@ -1,0 +1,3 @@
+TRACommandHeader.Command1Header.Icon.Normal = "I_CAAGeoSet";
+TRACommandHeader.Command2Header.Icon.Normal = "I_CAAPoint";
+TRACommandHeader.Command3Header.Icon.Normal = "I_CAAGeoSet";

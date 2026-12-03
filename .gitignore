@@ -1,0 +1,29 @@
+# CATIA CAA build and generated outputs
+win_b64/
+**/Objects/
+**/LocalGenerated/
+**/ProtectedGenerated/
+**/PublicGenerated/
+**/PrivateGenerated/
+**/ImportedInterfaces/
+
+# IDE and compiler caches
+.vs/
+*.ncb
+*.suo
+*.user
+*.pdb
+*.obj
+*.o
+*.ilk
+*.pch
+*.idb
+*.exp
+*.lib
+*.dll
+*.exe
+
+# CATIA local settings, logs, and environment files
+ToolsData/CATSettings/
+ToolsData/Log/
+ToolsData/CATEnv/*.txt

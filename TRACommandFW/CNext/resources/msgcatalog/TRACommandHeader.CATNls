@@ -1,0 +1,18 @@
+TRACommandHeader.Command1Header.Title = "CreateGeoSet";
+TRACommandHeader.Command1Header.ShortHelp = "Short Help CreateGeoSet";
+TRACommandHeader.Command1Header.Help = "Help";
+TRACommandHeader.Command1Header.LongHelp = "Long Help";
+
+
+TRACommandHeader.Command2Header.Title = "CreatePoint";
+TRACommandHeader.Command2Header.ShortHelp = "Short Help CreatePoint";
+TRACommandHeader.Command2Header.Help = "Help";
+TRACommandHeader.Command2Header.LongHelp = "Long Help";
+
+TRACommandHeader.Command3Header.Title = "Create Bolt";
+TRACommandHeader.Command3Header.ShortHelp = "Create a table-driven hex-head bolt CATPart";
+TRACommandHeader.Command3Header.Help = "Create a bolt from the dimension table";
+TRACommandHeader.Command3Header.LongHelp = "Choose a bolt size, type the length, select dimensional limits, and create a CATPart.";
+
+
+

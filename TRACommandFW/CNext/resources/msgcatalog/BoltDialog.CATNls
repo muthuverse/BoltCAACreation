@@ -1,0 +1,9 @@
+BoltDialog.Window.Title = "Hex-Head Bolt Generator";
+BoltDialog.SizeLabel.Title = "d";
+BoltDialog.LengthLabel.Title = "L (mm)";
+BoltDialog.PitchLabel.Title = "P (mm)";
+BoltDialog.ThreadLengthLabel.Title = "b (mm)";
+BoltDialog.ShankLimitLabel.Title = "ds";
+BoltDialog.HeadHeightLimitLabel.Title = "k";
+BoltDialog.AcrossFlatsLimitLabel.Title = "s";
+BoltDialog.StatusLabel.Title = "Status";

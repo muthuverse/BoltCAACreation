@@ -1,0 +1,100 @@
+CATDlgDialog BoltDialog
+{
+  STYLE = CATDlgWndBtnOKCancel|CATDlgGridLayout;
+}
+
+CATDlgLabel SizeLabel
+{
+  FATHER = BoltDialog;
+  GRID = { 0, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgCombo SizeCombo
+{
+  FATHER = BoltDialog;
+  GRID = { 0, 1, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgLabel LengthLabel
+{
+  FATHER = BoltDialog;
+  GRID = { 1, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgEditor LengthEditor
+{
+  FATHER = BoltDialog;
+  GRID = { 1, 1, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgLabel PitchLabel
+{
+  FATHER = BoltDialog;
+  GRID = { 2, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgEditor PitchEditor
+{
+  FATHER = BoltDialog;
+  GRID = { 2, 1, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgLabel ThreadLengthLabel
+{
+  FATHER = BoltDialog;
+  GRID = { 3, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgEditor ThreadLengthEditor
+{
+  FATHER = BoltDialog;
+  GRID = { 3, 1, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgLabel ShankLimitLabel
+{
+  FATHER = BoltDialog;
+  GRID = { 4, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgCombo ShankLimitCombo
+{
+  FATHER = BoltDialog;
+  GRID = { 4, 1, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgLabel HeadHeightLimitLabel
+{
+  FATHER = BoltDialog;
+  GRID = { 5, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgCombo HeadHeightLimitCombo
+{
+  FATHER = BoltDialog;
+  GRID = { 5, 1, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgLabel AcrossFlatsLimitLabel
+{
+  FATHER = BoltDialog;
+  GRID = { 6, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgCombo AcrossFlatsLimitCombo
+{
+  FATHER = BoltDialog;
+  GRID = { 6, 1, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgLabel StatusLabel
+{
+  FATHER = BoltDialog;
+  GRID = { 7, 0, 1, 1, CATGRID_4SIDES };
+}
+
+CATDlgEditor StatusEditor
+{
+  FATHER = BoltDialog;
+  GRID = { 7, 1, 1, 1, CATGRID_4SIDES };
+}
